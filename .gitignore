@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+__pycache__/
+*.py
+*.db
+.DS_Store
+BingePlay_Project_Brief.pdf
