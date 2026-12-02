@@ -62,6 +62,6 @@ The database contains 5 normalized tables with over **100,000 watch sessions**, 
 ---
 
 ## 👤 Author
-- **Student:** [YOURNAME]
+- Student: Mohanasanthi
 - **Batch:** Data Science Program October 2026 Batch
 - **Course:** Week 4 Advanced SQL Minor Project
